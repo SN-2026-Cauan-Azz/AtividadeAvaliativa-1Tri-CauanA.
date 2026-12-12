@@ -1,79 +1,34 @@
 {
-  "updated_at": "2026-12-11T04:52:10.348875+00:00",
+  "updated_at": "2026-12-12T04:38:32.057427+00:00",
   "airport_icao": "SBGL",
   "airport_name": "Rio de Janeiro / Galeao",
   "source": "AviationStack",
   "arrivals": [
     {
-      "callsign": "TK8643",
-      "airline": "Turkish Airlines",
-      "airport": "SBGR",
-      "airport_name": "Sao Paulo / Guarulhos",
-      "scheduled": "2026-12-11T07:40:00+00:00",
-      "time_iso": "2026-12-11T07:40:00+00:00",
+      "callsign": "G31974",
+      "airline": "GOL",
+      "airport": "SBSP",
+      "airport_name": "Sao Paulo / Congonhas",
+      "scheduled": "2026-12-12T08:55:00+00:00",
+      "time_iso": "2026-12-12T08:55:00+00:00",
       "status": "programado"
     },
     {
-      "callsign": "QF3947",
-      "airline": "Qantas",
-      "airport": "SBGR",
-      "airport_name": "Sao Paulo / Guarulhos",
-      "scheduled": "2026-12-11T07:40:00+00:00",
-      "time_iso": "2026-12-11T07:40:00+00:00",
+      "callsign": "TP4099",
+      "airline": "TAP Air Portugal",
+      "airport": "SBSP",
+      "airport_name": "Sao Paulo / Congonhas",
+      "scheduled": "2026-12-12T08:55:00+00:00",
+      "time_iso": "2026-12-12T08:55:00+00:00",
       "status": "programado"
     },
     {
-      "callsign": "IB6603",
-      "airline": "Iberia",
-      "airport": "SBGR",
-      "airport_name": "Sao Paulo / Guarulhos",
-      "scheduled": "2026-12-11T07:40:00+00:00",
-      "time_iso": "2026-12-11T07:40:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "AR8002",
-      "airline": "Aerolineas Argentinas",
-      "airport": "SBGR",
-      "airport_name": "Sao Paulo / Guarulhos",
-      "scheduled": "2026-12-11T07:40:00+00:00",
-      "time_iso": "2026-12-11T07:40:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "AR1308",
-      "airline": "Aerolineas Argentinas",
-      "airport": "SABE",
-      "airport_name": "SABE",
-      "scheduled": "2026-12-11T10:15:00+00:00",
-      "time_iso": "2026-12-11T10:15:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "LA5956",
-      "airline": "LATAM Airlines",
-      "airport": "SABE",
-      "airport_name": "SABE",
-      "scheduled": "2026-12-11T10:15:00+00:00",
-      "time_iso": "2026-12-11T10:15:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "AZ4624",
-      "airline": "Alitalia",
-      "airport": "SABE",
-      "airport_name": "SABE",
-      "scheduled": "2026-12-11T10:15:00+00:00",
-      "time_iso": "2026-12-11T10:15:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "AD4447",
-      "airline": "Azul",
-      "airport": "SBKP",
-      "airport_name": "Campinas / Viracopos",
-      "scheduled": "2026-12-11T09:00:00+00:00",
-      "time_iso": "2026-12-11T09:00:00+00:00",
+      "callsign": "CM3513",
+      "airline": "Copa Airlines",
+      "airport": "SBSP",
+      "airport_name": "Sao Paulo / Congonhas",
+      "scheduled": "2026-12-12T08:55:00+00:00",
+      "time_iso": "2026-12-12T08:55:00+00:00",
       "status": "programado"
     },
     {
@@ -81,8 +36,8 @@
       "airline": "LATAM Airlines",
       "airport": "SCEL",
       "airport_name": "SCEL",
-      "scheduled": "2026-12-11T11:30:00+00:00",
-      "time_iso": "2026-12-11T11:30:00+00:00",
+      "scheduled": "2026-12-12T11:30:00+00:00",
+      "time_iso": "2026-12-12T11:30:00+00:00",
       "status": "programado"
     },
     {
@@ -90,8 +45,8 @@
       "airline": "Qantas",
       "airport": "SCEL",
       "airport_name": "SCEL",
-      "scheduled": "2026-12-11T11:30:00+00:00",
-      "time_iso": "2026-12-11T11:30:00+00:00",
+      "scheduled": "2026-12-12T11:30:00+00:00",
+      "time_iso": "2026-12-12T11:30:00+00:00",
       "status": "programado"
     },
     {
@@ -99,8 +54,8 @@
       "airline": "Delta Air Lines",
       "airport": "SCEL",
       "airport_name": "SCEL",
-      "scheduled": "2026-12-11T11:30:00+00:00",
-      "time_iso": "2026-12-11T11:30:00+00:00",
+      "scheduled": "2026-12-12T11:30:00+00:00",
+      "time_iso": "2026-12-12T11:30:00+00:00",
       "status": "programado"
     },
     {
@@ -108,8 +63,44 @@
       "airline": "LATAM Airlines",
       "airport": "SBGR",
       "airport_name": "Sao Paulo / Guarulhos",
-      "scheduled": "2026-12-11T08:30:00+00:00",
-      "time_iso": "2026-12-11T08:30:00+00:00",
+      "scheduled": "2026-12-12T08:30:00+00:00",
+      "time_iso": "2026-12-12T08:30:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "TK8643",
+      "airline": "Turkish Airlines",
+      "airport": "SBGR",
+      "airport_name": "Sao Paulo / Guarulhos",
+      "scheduled": "2026-12-12T07:40:00+00:00",
+      "time_iso": "2026-12-12T07:40:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "QF3947",
+      "airline": "Qantas",
+      "airport": "SBGR",
+      "airport_name": "Sao Paulo / Guarulhos",
+      "scheduled": "2026-12-12T07:40:00+00:00",
+      "time_iso": "2026-12-12T07:40:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "IB6513",
+      "airline": "Iberia",
+      "airport": "SBGR",
+      "airport_name": "Sao Paulo / Guarulhos",
+      "scheduled": "2026-12-12T07:40:00+00:00",
+      "time_iso": "2026-12-12T07:40:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "AR8012",
+      "airline": "Aerolineas Argentinas",
+      "airport": "SBGR",
+      "airport_name": "Sao Paulo / Guarulhos",
+      "scheduled": "2026-12-12T07:40:00+00:00",
+      "time_iso": "2026-12-12T07:40:00+00:00",
       "status": "programado"
     },
     {
@@ -117,8 +108,8 @@
       "airline": "Azul",
       "airport": "SBCT",
       "airport_name": "Curitiba",
-      "scheduled": "2026-12-11T09:00:00+00:00",
-      "time_iso": "2026-12-11T09:00:00+00:00",
+      "scheduled": "2026-12-12T09:00:00+00:00",
+      "time_iso": "2026-12-12T09:00:00+00:00",
       "status": "programado"
     },
     {
@@ -126,8 +117,8 @@
       "airline": "TAP Air Portugal",
       "airport": "SBCT",
       "airport_name": "Curitiba",
-      "scheduled": "2026-12-11T09:00:00+00:00",
-      "time_iso": "2026-12-11T09:00:00+00:00",
+      "scheduled": "2026-12-12T09:00:00+00:00",
+      "time_iso": "2026-12-12T09:00:00+00:00",
       "status": "programado"
     },
     {
@@ -135,8 +126,8 @@
       "airline": "Alitalia",
       "airport": "SBCT",
       "airport_name": "Curitiba",
-      "scheduled": "2026-12-11T09:00:00+00:00",
-      "time_iso": "2026-12-11T09:00:00+00:00",
+      "scheduled": "2026-12-12T09:00:00+00:00",
+      "time_iso": "2026-12-12T09:00:00+00:00",
       "status": "programado"
     },
     {
@@ -144,8 +135,8 @@
       "airline": "LATAM Airlines",
       "airport": "SBBR",
       "airport_name": "Brasilia",
-      "scheduled": "2026-12-11T09:50:00+00:00",
-      "time_iso": "2026-12-11T09:50:00+00:00",
+      "scheduled": "2026-12-12T09:50:00+00:00",
+      "time_iso": "2026-12-12T09:50:00+00:00",
       "status": "programado"
     },
     {
@@ -153,17 +144,26 @@
       "airline": "TAP Air Portugal",
       "airport": "SBBR",
       "airport_name": "Brasilia",
-      "scheduled": "2026-12-11T09:50:00+00:00",
-      "time_iso": "2026-12-11T09:50:00+00:00",
+      "scheduled": "2026-12-12T09:50:00+00:00",
+      "time_iso": "2026-12-12T09:50:00+00:00",
       "status": "programado"
     },
     {
-      "callsign": "KL705",
-      "airline": "KLM",
-      "airport": "EHAM",
-      "airport_name": "EHAM",
-      "scheduled": "2026-12-11T18:40:00+00:00",
-      "time_iso": "2026-12-11T18:40:00+00:00",
+      "callsign": "AR8267",
+      "airline": "Aerolineas Argentinas",
+      "airport": "SBBR",
+      "airport_name": "Brasilia",
+      "scheduled": "2026-12-12T09:50:00+00:00",
+      "time_iso": "2026-12-12T09:50:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "AD4447",
+      "airline": "Azul",
+      "airport": "SBKP",
+      "airport_name": "Campinas / Viracopos",
+      "scheduled": "2026-12-12T07:20:00+00:00",
+      "time_iso": "2026-12-12T07:20:00+00:00",
       "status": "programado"
     },
     {
@@ -171,8 +171,8 @@
       "airline": "LATAM Airlines",
       "airport": "SBGR",
       "airport_name": "Sao Paulo / Guarulhos",
-      "scheduled": "2026-12-11T07:40:00+00:00",
-      "time_iso": "2026-12-11T07:40:00+00:00",
+      "scheduled": "2026-12-12T07:40:00+00:00",
+      "time_iso": "2026-12-12T07:40:00+00:00",
       "status": "programado"
     },
     {
@@ -180,8 +180,8 @@
       "airline": "TAP Air Portugal",
       "airport": "SBGR",
       "airport_name": "Sao Paulo / Guarulhos",
-      "scheduled": "2026-12-11T06:25:00+00:00",
-      "time_iso": "2026-12-11T06:25:00+00:00",
+      "scheduled": "2026-12-12T06:25:00+00:00",
+      "time_iso": "2026-12-12T06:25:00+00:00",
       "status": "programado"
     },
     {
@@ -189,8 +189,17 @@
       "airline": "KLM",
       "airport": "SBGR",
       "airport_name": "Sao Paulo / Guarulhos",
-      "scheduled": "2026-12-11T06:25:00+00:00",
-      "time_iso": "2026-12-11T06:25:00+00:00",
+      "scheduled": "2026-12-12T06:25:00+00:00",
+      "time_iso": "2026-12-12T06:25:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "DT6080",
+      "airline": "TAAG Angola Airlines",
+      "airport": "SBGR",
+      "airport_name": "Sao Paulo / Guarulhos",
+      "scheduled": "2026-12-12T06:25:00+00:00",
+      "time_iso": "2026-12-12T06:25:00+00:00",
       "status": "programado"
     },
     {
@@ -198,26 +207,17 @@
       "airline": "avianca",
       "airport": "SBGR",
       "airport_name": "Sao Paulo / Guarulhos",
-      "scheduled": "2026-12-11T06:25:00+00:00",
-      "time_iso": "2026-12-11T06:25:00+00:00",
+      "scheduled": "2026-12-12T06:25:00+00:00",
+      "time_iso": "2026-12-12T06:25:00+00:00",
       "status": "programado"
     },
     {
-      "callsign": "AT9092",
-      "airline": "Royal Air Maroc",
-      "airport": "SBGR",
-      "airport_name": "Sao Paulo / Guarulhos",
-      "scheduled": "2026-12-11T06:25:00+00:00",
-      "time_iso": "2026-12-11T06:25:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "AR7447",
+      "callsign": "AR7593",
       "airline": "Aerolineas Argentinas",
       "airport": "SBGR",
       "airport_name": "Sao Paulo / Guarulhos",
-      "scheduled": "2026-12-11T06:25:00+00:00",
-      "time_iso": "2026-12-11T06:25:00+00:00",
+      "scheduled": "2026-12-12T06:25:00+00:00",
+      "time_iso": "2026-12-12T06:25:00+00:00",
       "status": "programado"
     },
     {
@@ -225,17 +225,8 @@
       "airline": "JetSMART",
       "airport": "SAEZ",
       "airport_name": "SAEZ",
-      "scheduled": "2026-12-11T09:30:00+00:00",
-      "time_iso": "2026-12-11T09:30:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "AF484",
-      "airline": "Air France",
-      "airport": "LFPG",
-      "airport_name": "LFPG",
-      "scheduled": "2026-12-11T18:30:00+00:00",
-      "time_iso": "2026-12-11T18:30:00+00:00",
+      "scheduled": "2026-12-12T09:30:00+00:00",
+      "time_iso": "2026-12-12T09:30:00+00:00",
       "status": "programado"
     },
     {
@@ -243,8 +234,8 @@
       "airline": "Azul",
       "airport": "SBCF",
       "airport_name": "Belo Horizonte / Confins",
-      "scheduled": "2026-12-11T07:20:00+00:00",
-      "time_iso": "2026-12-11T07:20:00+00:00",
+      "scheduled": "2026-12-12T07:20:00+00:00",
+      "time_iso": "2026-12-12T07:20:00+00:00",
       "status": "programado"
     },
     {
@@ -252,8 +243,26 @@
       "airline": "Copa Airlines",
       "airport": "SBCF",
       "airport_name": "Belo Horizonte / Confins",
-      "scheduled": "2026-12-11T07:20:00+00:00",
-      "time_iso": "2026-12-11T07:20:00+00:00",
+      "scheduled": "2026-12-12T07:20:00+00:00",
+      "time_iso": "2026-12-12T07:20:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "AF484",
+      "airline": "Air France",
+      "airport": "LFPG",
+      "airport_name": "LFPG",
+      "scheduled": "2026-12-12T18:30:00+00:00",
+      "time_iso": "2026-12-12T18:30:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "KL705",
+      "airline": "KLM",
+      "airport": "EHAM",
+      "airport_name": "EHAM",
+      "scheduled": "2026-12-12T18:40:00+00:00",
+      "time_iso": "2026-12-12T18:40:00+00:00",
       "status": "programado"
     },
     {
@@ -261,17 +270,17 @@
       "airline": "GOL",
       "airport": "SBVT",
       "airport_name": "Vitoria",
-      "scheduled": "2026-12-11T06:50:00+00:00",
-      "time_iso": "2026-12-11T06:50:00+00:00",
+      "scheduled": "2026-12-12T06:50:00+00:00",
+      "time_iso": "2026-12-12T06:50:00+00:00",
       "status": "programado"
     },
     {
-      "callsign": "AR7571",
-      "airline": "Aerolineas Argentinas",
+      "callsign": "H26144",
+      "airline": "SKY Airline",
       "airport": "SBVT",
       "airport_name": "Vitoria",
-      "scheduled": "2026-12-11T06:50:00+00:00",
-      "time_iso": "2026-12-11T06:50:00+00:00",
+      "scheduled": "2026-12-12T06:50:00+00:00",
+      "time_iso": "2026-12-12T06:50:00+00:00",
       "status": "programado"
     },
     {
@@ -279,62 +288,26 @@
       "airline": "Aerolineas Argentinas",
       "airport": "SBVT",
       "airport_name": "Vitoria",
-      "scheduled": "2026-12-11T06:50:00+00:00",
-      "time_iso": "2026-12-11T06:50:00+00:00",
+      "scheduled": "2026-12-12T06:50:00+00:00",
+      "time_iso": "2026-12-12T06:50:00+00:00",
       "status": "programado"
     },
     {
-      "callsign": "AR1260",
+      "callsign": "AR7571",
       "airline": "Aerolineas Argentinas",
-      "airport": "SABE",
-      "airport_name": "SABE",
-      "scheduled": "2026-12-11T08:55:00+00:00",
-      "time_iso": "2026-12-11T08:55:00+00:00",
+      "airport": "SBVT",
+      "airport_name": "Vitoria",
+      "scheduled": "2026-12-12T06:50:00+00:00",
+      "time_iso": "2026-12-12T06:50:00+00:00",
       "status": "programado"
     },
     {
-      "callsign": "MU8872",
-      "airline": "China Eastern Airlines",
-      "airport": "SABE",
-      "airport_name": "SABE",
-      "scheduled": "2026-12-11T08:55:00+00:00",
-      "time_iso": "2026-12-11T08:55:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "LA5953",
-      "airline": "LATAM Airlines",
-      "airport": "SABE",
-      "airport_name": "SABE",
-      "scheduled": "2026-12-11T08:55:00+00:00",
-      "time_iso": "2026-12-11T08:55:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "G33020",
-      "airline": "GOL",
-      "airport": "SABE",
-      "airport_name": "SABE",
-      "scheduled": "2026-12-11T08:55:00+00:00",
-      "time_iso": "2026-12-11T08:55:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "H21814",
-      "airline": "SKY Airline",
+      "callsign": "JA754",
+      "airline": "JetSMART",
       "airport": "SCEL",
       "airport_name": "SCEL",
-      "scheduled": "2026-12-11T10:10:00+00:00",
-      "time_iso": "2026-12-11T10:10:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "G35320",
-      "airline": "GOL",
-      "airport": "SCEL",
-      "airport_name": "SCEL",
-      "scheduled": "2026-12-11T10:10:00+00:00",
-      "time_iso": "2026-12-11T10:10:00+00:00",
+      "scheduled": "2026-12-12T10:05:00+00:00",
+      "time_iso": "2026-12-12T10:05:00+00:00",
       "status": "programado"
     },
     {
@@ -342,8 +315,8 @@
       "airline": "LATAM Airlines",
       "airport": "SCEL",
       "airport_name": "SCEL",
-      "scheduled": "2026-12-11T09:40:00+00:00",
-      "time_iso": "2026-12-11T09:40:00+00:00",
+      "scheduled": "2026-12-12T09:40:00+00:00",
+      "time_iso": "2026-12-12T09:40:00+00:00",
       "status": "programado"
     },
     {
@@ -351,359 +324,8 @@
       "airline": "Qantas",
       "airport": "SCEL",
       "airport_name": "SCEL",
-      "scheduled": "2026-12-11T09:40:00+00:00",
-      "time_iso": "2026-12-11T09:40:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "LA3697",
-      "airline": "LATAM Airlines",
-      "airport": "SBSV",
-      "airport_name": "Salvador",
-      "scheduled": "2026-12-11T07:20:00+00:00",
-      "time_iso": "2026-12-11T07:20:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "AR8309",
-      "airline": "Aerolineas Argentinas",
-      "airport": "SBSV",
-      "airport_name": "Salvador",
-      "scheduled": "2026-12-11T07:20:00+00:00",
-      "time_iso": "2026-12-11T07:20:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "G31857",
-      "airline": "GOL",
-      "airport": "SBNF",
-      "airport_name": "Navegantes",
-      "scheduled": "2026-12-11T07:05:00+00:00",
-      "time_iso": "2026-12-11T07:05:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "TP5780",
-      "airline": "TAP Air Portugal",
-      "airport": "SBNF",
-      "airport_name": "Navegantes",
-      "scheduled": "2026-12-11T07:05:00+00:00",
-      "time_iso": "2026-12-11T07:05:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "AR7558",
-      "airline": "Aerolineas Argentinas",
-      "airport": "SBNF",
-      "airport_name": "Navegantes",
-      "scheduled": "2026-12-11T07:05:00+00:00",
-      "time_iso": "2026-12-11T07:05:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "G31562",
-      "airline": "GOL",
-      "airport": "SBGR",
-      "airport_name": "Sao Paulo / Guarulhos",
-      "scheduled": "2026-12-11T06:25:00+00:00",
-      "time_iso": "2026-12-11T06:25:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "G31987",
-      "airline": "GOL",
-      "airport": "SBFL",
-      "airport_name": "Florianopolis",
-      "scheduled": "2026-12-11T07:05:00+00:00",
-      "time_iso": "2026-12-11T07:05:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "TP4090",
-      "airline": "TAP Air Portugal",
-      "airport": "SBFL",
-      "airport_name": "Florianopolis",
-      "scheduled": "2026-12-11T07:05:00+00:00",
-      "time_iso": "2026-12-11T07:05:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "G32049",
-      "airline": "GOL",
-      "airport": "SBCT",
-      "airport_name": "Curitiba",
-      "scheduled": "2026-12-11T06:55:00+00:00",
-      "time_iso": "2026-12-11T06:55:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "TP5847",
-      "airline": "TAP Air Portugal",
-      "airport": "SBCT",
-      "airport_name": "Curitiba",
-      "scheduled": "2026-12-11T06:55:00+00:00",
-      "time_iso": "2026-12-11T06:55:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "KL9283",
-      "airline": "KLM",
-      "airport": "SBCT",
-      "airport_name": "Curitiba",
-      "scheduled": "2026-12-11T06:55:00+00:00",
-      "time_iso": "2026-12-11T06:55:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "H26111",
-      "airline": "SKY Airline",
-      "airport": "SBCT",
-      "airport_name": "Curitiba",
-      "scheduled": "2026-12-11T06:55:00+00:00",
-      "time_iso": "2026-12-11T06:55:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "EK3682",
-      "airline": "Emirates",
-      "airport": "SBCT",
-      "airport_name": "Curitiba",
-      "scheduled": "2026-12-11T06:55:00+00:00",
-      "time_iso": "2026-12-11T06:55:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "G31444",
-      "airline": "GOL",
-      "airport": "SBSP",
-      "airport_name": "Sao Paulo / Congonhas",
-      "scheduled": "2026-12-11T07:05:00+00:00",
-      "time_iso": "2026-12-11T07:05:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "TP5987",
-      "airline": "TAP Air Portugal",
-      "airport": "SBSP",
-      "airport_name": "Sao Paulo / Congonhas",
-      "scheduled": "2026-12-11T07:05:00+00:00",
-      "time_iso": "2026-12-11T07:05:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "CM3676",
-      "airline": "Copa Airlines",
-      "airport": "SBSP",
-      "airport_name": "Sao Paulo / Congonhas",
-      "scheduled": "2026-12-11T07:05:00+00:00",
-      "time_iso": "2026-12-11T07:05:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "G32031",
-      "airline": "GOL",
-      "airport": "SBCF",
-      "airport_name": "Belo Horizonte / Confins",
-      "scheduled": "2026-12-11T07:00:00+00:00",
-      "time_iso": "2026-12-11T07:00:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "TP5840",
-      "airline": "TAP Air Portugal",
-      "airport": "SBCF",
-      "airport_name": "Belo Horizonte / Confins",
-      "scheduled": "2026-12-11T07:00:00+00:00",
-      "time_iso": "2026-12-11T07:00:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "H26105",
-      "airline": "SKY Airline",
-      "airport": "SBCF",
-      "airport_name": "Belo Horizonte / Confins",
-      "scheduled": "2026-12-11T07:00:00+00:00",
-      "time_iso": "2026-12-11T07:00:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "CM3561",
-      "airline": "Copa Airlines",
-      "airport": "SBCF",
-      "airport_name": "Belo Horizonte / Confins",
-      "scheduled": "2026-12-11T07:00:00+00:00",
-      "time_iso": "2026-12-11T07:00:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "AR7406",
-      "airline": "Aerolineas Argentinas",
-      "airport": "SBCF",
-      "airport_name": "Belo Horizonte / Confins",
-      "scheduled": "2026-12-11T07:00:00+00:00",
-      "time_iso": "2026-12-11T07:00:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "G31830",
-      "airline": "GOL",
-      "airport": "SBBR",
-      "airport_name": "Brasilia",
-      "scheduled": "2026-12-11T07:10:00+00:00",
-      "time_iso": "2026-12-11T07:10:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "TP4052",
-      "airline": "TAP Air Portugal",
-      "airport": "SBBR",
-      "airport_name": "Brasilia",
-      "scheduled": "2026-12-11T07:10:00+00:00",
-      "time_iso": "2026-12-11T07:10:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "H26103",
-      "airline": "SKY Airline",
-      "airport": "SBBR",
-      "airport_name": "Brasilia",
-      "scheduled": "2026-12-11T07:10:00+00:00",
-      "time_iso": "2026-12-11T07:10:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "CM3544",
-      "airline": "Copa Airlines",
-      "airport": "SBBR",
-      "airport_name": "Brasilia",
-      "scheduled": "2026-12-11T07:10:00+00:00",
-      "time_iso": "2026-12-11T07:10:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "AR7414",
-      "airline": "Aerolineas Argentinas",
-      "airport": "SBBR",
-      "airport_name": "Brasilia",
-      "scheduled": "2026-12-11T07:10:00+00:00",
-      "time_iso": "2026-12-11T07:10:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "G31909",
-      "airline": "GOL",
-      "airport": "SBKP",
-      "airport_name": "Campinas / Viracopos",
-      "scheduled": "2026-12-11T05:45:00+00:00",
-      "time_iso": "2026-12-11T05:45:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "CM3768",
-      "airline": "Copa Airlines",
-      "airport": "SBKP",
-      "airport_name": "Campinas / Viracopos",
-      "scheduled": "2026-12-11T05:45:00+00:00",
-      "time_iso": "2026-12-11T05:45:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "AV2677",
-      "airline": "avianca",
-      "airport": "SBKP",
-      "airport_name": "Campinas / Viracopos",
-      "scheduled": "2026-12-11T05:45:00+00:00",
-      "time_iso": "2026-12-11T05:45:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "TP5885",
-      "airline": "TAP Air Portugal",
-      "airport": "SBKP",
-      "airport_name": "Campinas / Viracopos",
-      "scheduled": "2026-12-11T05:45:00+00:00",
-      "time_iso": "2026-12-11T05:45:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "KL9471",
-      "airline": "KLM",
-      "airport": "SBKP",
-      "airport_name": "Campinas / Viracopos",
-      "scheduled": "2026-12-11T05:45:00+00:00",
-      "time_iso": "2026-12-11T05:45:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "CM3755",
-      "airline": "Copa Airlines",
-      "airport": "SBKP",
-      "airport_name": "Campinas / Viracopos",
-      "scheduled": "2026-12-11T05:45:00+00:00",
-      "time_iso": "2026-12-11T05:45:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "AV2660",
-      "airline": "avianca",
-      "airport": "SBKP",
-      "airport_name": "Campinas / Viracopos",
-      "scheduled": "2026-12-11T05:45:00+00:00",
-      "time_iso": "2026-12-11T05:45:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "G31899",
-      "airline": "GOL",
-      "airport": "SBSV",
-      "airport_name": "Salvador",
-      "scheduled": "2026-12-11T07:10:00+00:00",
-      "time_iso": "2026-12-11T07:10:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "TP5976",
-      "airline": "TAP Air Portugal",
-      "airport": "SBSV",
-      "airport_name": "Salvador",
-      "scheduled": "2026-12-11T07:10:00+00:00",
-      "time_iso": "2026-12-11T07:10:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "H26165",
-      "airline": "SKY Airline",
-      "airport": "SBSV",
-      "airport_name": "Salvador",
-      "scheduled": "2026-12-11T07:10:00+00:00",
-      "time_iso": "2026-12-11T07:10:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "CM3760",
-      "airline": "Copa Airlines",
-      "airport": "SBSV",
-      "airport_name": "Salvador",
-      "scheduled": "2026-12-11T07:10:00+00:00",
-      "time_iso": "2026-12-11T07:10:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "AR7487",
-      "airline": "Aerolineas Argentinas",
-      "airport": "SBSV",
-      "airport_name": "Salvador",
-      "scheduled": "2026-12-11T07:10:00+00:00",
-      "time_iso": "2026-12-11T07:10:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "JA762",
-      "airline": "JetSMART",
-      "airport": "SCEL",
-      "airport_name": "SCEL",
-      "scheduled": "2026-12-11T08:35:00+00:00",
-      "time_iso": "2026-12-11T08:35:00+00:00",
+      "scheduled": "2026-12-12T09:40:00+00:00",
+      "time_iso": "2026-12-12T09:40:00+00:00",
       "status": "programado"
     },
     {
@@ -711,179 +333,53 @@
       "airline": "GOL",
       "airport": "SBPA",
       "airport_name": "Porto Alegre",
-      "scheduled": "2026-12-11T07:00:00+00:00",
-      "time_iso": "2026-12-11T07:00:00+00:00",
+      "scheduled": "2026-12-12T07:05:00+00:00",
+      "time_iso": "2026-12-12T07:05:00+00:00",
       "status": "programado"
     },
     {
-      "callsign": "TP4213",
-      "airline": "TAP Air Portugal",
-      "airport": "SBPA",
-      "airport_name": "Porto Alegre",
-      "scheduled": "2026-12-11T07:00:00+00:00",
-      "time_iso": "2026-12-11T07:00:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "H26170",
+      "callsign": "H26198",
       "airline": "SKY Airline",
       "airport": "SBPA",
       "airport_name": "Porto Alegre",
-      "scheduled": "2026-12-11T07:00:00+00:00",
-      "time_iso": "2026-12-11T07:00:00+00:00",
+      "scheduled": "2026-12-12T07:05:00+00:00",
+      "time_iso": "2026-12-12T07:05:00+00:00",
       "status": "programado"
     },
     {
-      "callsign": "CM3644",
+      "callsign": "CM3657",
       "airline": "Copa Airlines",
       "airport": "SBPA",
       "airport_name": "Porto Alegre",
-      "scheduled": "2026-12-11T07:00:00+00:00",
-      "time_iso": "2026-12-11T07:00:00+00:00",
+      "scheduled": "2026-12-12T07:05:00+00:00",
+      "time_iso": "2026-12-12T07:05:00+00:00",
       "status": "programado"
     },
     {
-      "callsign": "G37589",
+      "callsign": "G31857",
       "airline": "GOL",
-      "airport": "SUMU",
-      "airport_name": "SUMU",
-      "scheduled": "2026-12-11T07:15:00+00:00",
-      "time_iso": "2026-12-11T07:15:00+00:00",
+      "airport": "SBNF",
+      "airport_name": "Navegantes",
+      "scheduled": "2026-12-12T07:05:00+00:00",
+      "time_iso": "2026-12-12T07:05:00+00:00",
       "status": "programado"
     },
     {
-      "callsign": "KL9497",
-      "airline": "KLM",
-      "airport": "SUMU",
-      "airport_name": "SUMU",
-      "scheduled": "2026-12-11T07:15:00+00:00",
-      "time_iso": "2026-12-11T07:15:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "EK3744",
-      "airline": "Emirates",
-      "airport": "SUMU",
-      "airport_name": "SUMU",
-      "scheduled": "2026-12-11T07:15:00+00:00",
-      "time_iso": "2026-12-11T07:15:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "G31969",
-      "airline": "GOL",
-      "airport": "SBSG",
-      "airport_name": "Natal",
-      "scheduled": "2026-12-11T07:30:00+00:00",
-      "time_iso": "2026-12-11T07:30:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "H26164",
-      "airline": "SKY Airline",
-      "airport": "SBSG",
-      "airport_name": "Natal",
-      "scheduled": "2026-12-11T07:30:00+00:00",
-      "time_iso": "2026-12-11T07:30:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "TP4236",
+      "callsign": "TP5780",
       "airline": "TAP Air Portugal",
-      "airport": "SBSG",
-      "airport_name": "Natal",
-      "scheduled": "2026-12-11T07:30:00+00:00",
-      "time_iso": "2026-12-11T07:30:00+00:00",
+      "airport": "SBNF",
+      "airport_name": "Navegantes",
+      "scheduled": "2026-12-12T07:05:00+00:00",
+      "time_iso": "2026-12-12T07:05:00+00:00",
       "status": "programado"
     },
     {
-      "callsign": "KL9309",
-      "airline": "KLM",
-      "airport": "SBSG",
-      "airport_name": "Natal",
-      "scheduled": "2026-12-11T07:30:00+00:00",
-      "time_iso": "2026-12-11T07:30:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "H26146",
-      "airline": "SKY Airline",
-      "airport": "SBSG",
-      "airport_name": "Natal",
-      "scheduled": "2026-12-11T07:30:00+00:00",
-      "time_iso": "2026-12-11T07:30:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "CM3751",
-      "airline": "Copa Airlines",
-      "airport": "SBSG",
-      "airport_name": "Natal",
-      "scheduled": "2026-12-11T07:30:00+00:00",
-      "time_iso": "2026-12-11T07:30:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "AR7611",
+      "callsign": "AR7558",
       "airline": "Aerolineas Argentinas",
-      "airport": "SBSG",
-      "airport_name": "Natal",
-      "scheduled": "2026-12-11T07:30:00+00:00",
-      "time_iso": "2026-12-11T07:30:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "G32081",
-      "airline": "GOL",
-      "airport": "SBMO",
-      "airport_name": "Maceio",
-      "scheduled": "2026-12-11T06:50:00+00:00",
-      "time_iso": "2026-12-11T06:50:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "H26190",
-      "airline": "SKY Airline",
-      "airport": "SBMO",
-      "airport_name": "Maceio",
-      "scheduled": "2026-12-11T06:50:00+00:00",
-      "time_iso": "2026-12-11T06:50:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "AV2600",
-      "airline": "avianca",
-      "airport": "SBMO",
-      "airport_name": "Maceio",
-      "scheduled": "2026-12-11T06:50:00+00:00",
-      "time_iso": "2026-12-11T06:50:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "TP5850",
-      "airline": "TAP Air Portugal",
-      "airport": "SBMO",
-      "airport_name": "Maceio",
-      "scheduled": "2026-12-11T06:50:00+00:00",
-      "time_iso": "2026-12-11T06:50:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "H26108",
-      "airline": "SKY Airline",
-      "airport": "SBMO",
-      "airport_name": "Maceio",
-      "scheduled": "2026-12-11T06:50:00+00:00",
-      "time_iso": "2026-12-11T06:50:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "AR7547",
-      "airline": "Aerolineas Argentinas",
-      "airport": "SBMO",
-      "airport_name": "Maceio",
-      "scheduled": "2026-12-11T06:50:00+00:00",
-      "time_iso": "2026-12-11T06:50:00+00:00",
+      "airport": "SBNF",
+      "airport_name": "Navegantes",
+      "scheduled": "2026-12-12T07:05:00+00:00",
+      "time_iso": "2026-12-12T07:05:00+00:00",
       "status": "programado"
     },
     {
@@ -891,8 +387,17 @@
       "airline": "GOL",
       "airport": "SBGO",
       "airport_name": "Goiania",
-      "scheduled": "2026-12-11T06:40:00+00:00",
-      "time_iso": "2026-12-11T06:40:00+00:00",
+      "scheduled": "2026-12-12T06:50:00+00:00",
+      "time_iso": "2026-12-12T06:50:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "TP5927",
+      "airline": "TAP Air Portugal",
+      "airport": "SBGO",
+      "airport_name": "Goiania",
+      "scheduled": "2026-12-12T06:50:00+00:00",
+      "time_iso": "2026-12-12T06:50:00+00:00",
       "status": "programado"
     },
     {
@@ -900,73 +405,559 @@
       "airline": "TAP Air Portugal",
       "airport": "SBGO",
       "airport_name": "Goiania",
-      "scheduled": "2026-12-11T06:40:00+00:00",
-      "time_iso": "2026-12-11T06:40:00+00:00",
+      "scheduled": "2026-12-12T06:50:00+00:00",
+      "time_iso": "2026-12-12T06:50:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "H26197",
+      "airline": "SKY Airline",
+      "airport": "SBGO",
+      "airport_name": "Goiania",
+      "scheduled": "2026-12-12T06:50:00+00:00",
+      "time_iso": "2026-12-12T06:50:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "CM3730",
+      "airline": "Copa Airlines",
+      "airport": "SBGO",
+      "airport_name": "Goiania",
+      "scheduled": "2026-12-12T06:50:00+00:00",
+      "time_iso": "2026-12-12T06:50:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "AA7761",
+      "airline": "American Airlines",
+      "airport": "SBGO",
+      "airport_name": "Goiania",
+      "scheduled": "2026-12-12T06:50:00+00:00",
+      "time_iso": "2026-12-12T06:50:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "G31562",
+      "airline": "GOL",
+      "airport": "SBGR",
+      "airport_name": "Sao Paulo / Guarulhos",
+      "scheduled": "2026-12-12T06:25:00+00:00",
+      "time_iso": "2026-12-12T06:25:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "G31987",
+      "airline": "GOL",
+      "airport": "SBFL",
+      "airport_name": "Florianopolis",
+      "scheduled": "2026-12-12T07:20:00+00:00",
+      "time_iso": "2026-12-12T07:20:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "TP4090",
+      "airline": "TAP Air Portugal",
+      "airport": "SBFL",
+      "airport_name": "Florianopolis",
+      "scheduled": "2026-12-12T07:20:00+00:00",
+      "time_iso": "2026-12-12T07:20:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "G32031",
+      "airline": "GOL",
+      "airport": "SBCF",
+      "airport_name": "Belo Horizonte / Confins",
+      "scheduled": "2026-12-12T07:05:00+00:00",
+      "time_iso": "2026-12-12T07:05:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "TP5840",
+      "airline": "TAP Air Portugal",
+      "airport": "SBCF",
+      "airport_name": "Belo Horizonte / Confins",
+      "scheduled": "2026-12-12T07:05:00+00:00",
+      "time_iso": "2026-12-12T07:05:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "EK3674",
+      "airline": "Emirates",
+      "airport": "SBCF",
+      "airport_name": "Belo Horizonte / Confins",
+      "scheduled": "2026-12-12T07:05:00+00:00",
+      "time_iso": "2026-12-12T07:05:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "CM3561",
+      "airline": "Copa Airlines",
+      "airport": "SBCF",
+      "airport_name": "Belo Horizonte / Confins",
+      "scheduled": "2026-12-12T07:05:00+00:00",
+      "time_iso": "2026-12-12T07:05:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "AR7406",
+      "airline": "Aerolineas Argentinas",
+      "airport": "SBCF",
+      "airport_name": "Belo Horizonte / Confins",
+      "scheduled": "2026-12-12T07:05:00+00:00",
+      "time_iso": "2026-12-12T07:05:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "G32049",
+      "airline": "GOL",
+      "airport": "SBCT",
+      "airport_name": "Curitiba",
+      "scheduled": "2026-12-12T06:55:00+00:00",
+      "time_iso": "2026-12-12T06:55:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "TP5847",
+      "airline": "TAP Air Portugal",
+      "airport": "SBCT",
+      "airport_name": "Curitiba",
+      "scheduled": "2026-12-12T06:55:00+00:00",
+      "time_iso": "2026-12-12T06:55:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "G31444",
+      "airline": "GOL",
+      "airport": "SBSP",
+      "airport_name": "Sao Paulo / Congonhas",
+      "scheduled": "2026-12-12T07:00:00+00:00",
+      "time_iso": "2026-12-12T07:00:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "CM3676",
+      "airline": "Copa Airlines",
+      "airport": "SBSP",
+      "airport_name": "Sao Paulo / Congonhas",
+      "scheduled": "2026-12-12T07:00:00+00:00",
+      "time_iso": "2026-12-12T07:00:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "G31830",
+      "airline": "GOL",
+      "airport": "SBBR",
+      "airport_name": "Brasilia",
+      "scheduled": "2026-12-12T07:10:00+00:00",
+      "time_iso": "2026-12-12T07:10:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "CM3506",
+      "airline": "Copa Airlines",
+      "airport": "SBBR",
+      "airport_name": "Brasilia",
+      "scheduled": "2026-12-12T07:10:00+00:00",
+      "time_iso": "2026-12-12T07:10:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "AR7414",
+      "airline": "Aerolineas Argentinas",
+      "airport": "SBBR",
+      "airport_name": "Brasilia",
+      "scheduled": "2026-12-12T07:10:00+00:00",
+      "time_iso": "2026-12-12T07:10:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "AR1260",
+      "airline": "Aerolineas Argentinas",
+      "airport": "SABE",
+      "airport_name": "SABE",
+      "scheduled": "2026-12-12T08:55:00+00:00",
+      "time_iso": "2026-12-12T08:55:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "MU8872",
+      "airline": "China Eastern Airlines",
+      "airport": "SABE",
+      "airport_name": "SABE",
+      "scheduled": "2026-12-12T08:55:00+00:00",
+      "time_iso": "2026-12-12T08:55:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "LA5953",
+      "airline": "LATAM Airlines",
+      "airport": "SABE",
+      "airport_name": "SABE",
+      "scheduled": "2026-12-12T08:55:00+00:00",
+      "time_iso": "2026-12-12T08:55:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "G33020",
+      "airline": "GOL",
+      "airport": "SABE",
+      "airport_name": "SABE",
+      "scheduled": "2026-12-12T08:55:00+00:00",
+      "time_iso": "2026-12-12T08:55:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "G31909",
+      "airline": "GOL",
+      "airport": "SBKP",
+      "airport_name": "Campinas / Viracopos",
+      "scheduled": "2026-12-12T06:10:00+00:00",
+      "time_iso": "2026-12-12T06:10:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "TP5885",
+      "airline": "TAP Air Portugal",
+      "airport": "SBKP",
+      "airport_name": "Campinas / Viracopos",
+      "scheduled": "2026-12-12T06:10:00+00:00",
+      "time_iso": "2026-12-12T06:10:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "KL9471",
+      "airline": "KLM",
+      "airport": "SBKP",
+      "airport_name": "Campinas / Viracopos",
+      "scheduled": "2026-12-12T06:10:00+00:00",
+      "time_iso": "2026-12-12T06:10:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "CM3768",
+      "airline": "Copa Airlines",
+      "airport": "SBKP",
+      "airport_name": "Campinas / Viracopos",
+      "scheduled": "2026-12-12T06:10:00+00:00",
+      "time_iso": "2026-12-12T06:10:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "AV2677",
+      "airline": "avianca",
+      "airport": "SBKP",
+      "airport_name": "Campinas / Viracopos",
+      "scheduled": "2026-12-12T06:10:00+00:00",
+      "time_iso": "2026-12-12T06:10:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "JA762",
+      "airline": "JetSMART",
+      "airport": "SCEL",
+      "airport_name": "SCEL",
+      "scheduled": "2026-12-12T08:35:00+00:00",
+      "time_iso": "2026-12-12T08:35:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "G31871",
+      "airline": "GOL",
+      "airport": "SBRF",
+      "airport_name": "Recife",
+      "scheduled": "2026-12-12T07:10:00+00:00",
+      "time_iso": "2026-12-12T07:10:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "TP4225",
+      "airline": "TAP Air Portugal",
+      "airport": "SBRF",
+      "airport_name": "Recife",
+      "scheduled": "2026-12-12T07:10:00+00:00",
+      "time_iso": "2026-12-12T07:10:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "H26193",
+      "airline": "SKY Airline",
+      "airport": "SBRF",
+      "airport_name": "Recife",
+      "scheduled": "2026-12-12T07:10:00+00:00",
+      "time_iso": "2026-12-12T07:10:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "EK3696",
+      "airline": "Emirates",
+      "airport": "SBRF",
+      "airport_name": "Recife",
+      "scheduled": "2026-12-12T07:10:00+00:00",
+      "time_iso": "2026-12-12T07:10:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "CM3685",
+      "airline": "Copa Airlines",
+      "airport": "SBRF",
+      "airport_name": "Recife",
+      "scheduled": "2026-12-12T07:10:00+00:00",
+      "time_iso": "2026-12-12T07:10:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "AR7559",
+      "airline": "Aerolineas Argentinas",
+      "airport": "SBRF",
+      "airport_name": "Recife",
+      "scheduled": "2026-12-12T07:10:00+00:00",
+      "time_iso": "2026-12-12T07:10:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "G37589",
+      "airline": "GOL",
+      "airport": "SUMU",
+      "airport_name": "SUMU",
+      "scheduled": "2026-12-12T07:15:00+00:00",
+      "time_iso": "2026-12-12T07:15:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "KL9497",
+      "airline": "KLM",
+      "airport": "SUMU",
+      "airport_name": "SUMU",
+      "scheduled": "2026-12-12T07:15:00+00:00",
+      "time_iso": "2026-12-12T07:15:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "EK3744",
+      "airline": "Emirates",
+      "airport": "SUMU",
+      "airport_name": "SUMU",
+      "scheduled": "2026-12-12T07:15:00+00:00",
+      "time_iso": "2026-12-12T07:15:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "TP2543",
+      "airline": "TAP Air Portugal",
+      "airport": "LPPT",
+      "airport_name": "LPPT",
+      "scheduled": "2026-12-12T14:40:00+00:00",
+      "time_iso": "2026-12-12T14:40:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "G31869",
+      "airline": "GOL",
+      "airport": "SBFI",
+      "airport_name": "Foz do Iguacu",
+      "scheduled": "2026-12-12T06:55:00+00:00",
+      "time_iso": "2026-12-12T06:55:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "TP5874",
+      "airline": "TAP Air Portugal",
+      "airport": "SBFI",
+      "airport_name": "Foz do Iguacu",
+      "scheduled": "2026-12-12T06:55:00+00:00",
+      "time_iso": "2026-12-12T06:55:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "H26120",
+      "airline": "SKY Airline",
+      "airport": "SBFI",
+      "airport_name": "Foz do Iguacu",
+      "scheduled": "2026-12-12T06:55:00+00:00",
+      "time_iso": "2026-12-12T06:55:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "G32115",
+      "airline": "GOL",
+      "airport": "SBTE",
+      "airport_name": "Teresina",
+      "scheduled": "2026-12-12T06:45:00+00:00",
+      "time_iso": "2026-12-12T06:45:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "KL9477",
+      "airline": "KLM",
+      "airport": "SBTE",
+      "airport_name": "Teresina",
+      "scheduled": "2026-12-12T06:45:00+00:00",
+      "time_iso": "2026-12-12T06:45:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "G32121",
+      "airline": "GOL",
+      "airport": "SBSL",
+      "airport_name": "Sao Luis",
+      "scheduled": "2026-12-12T06:40:00+00:00",
+      "time_iso": "2026-12-12T06:40:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "KL9407",
+      "airline": "KLM",
+      "airport": "SBSL",
+      "airport_name": "Sao Luis",
+      "scheduled": "2026-12-12T06:40:00+00:00",
+      "time_iso": "2026-12-12T06:40:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "EK3724",
+      "airline": "Emirates",
+      "airport": "SBSL",
+      "airport_name": "Sao Luis",
+      "scheduled": "2026-12-12T06:40:00+00:00",
+      "time_iso": "2026-12-12T06:40:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "AV4656",
+      "airline": "avianca",
+      "airport": "SBSL",
+      "airport_name": "Sao Luis",
+      "scheduled": "2026-12-12T06:40:00+00:00",
+      "time_iso": "2026-12-12T06:40:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "AR7441",
+      "airline": "Aerolineas Argentinas",
+      "airport": "SBSL",
+      "airport_name": "Sao Luis",
+      "scheduled": "2026-12-12T06:40:00+00:00",
+      "time_iso": "2026-12-12T06:40:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "G31969",
+      "airline": "GOL",
+      "airport": "SBSG",
+      "airport_name": "Natal",
+      "scheduled": "2026-12-12T06:55:00+00:00",
+      "time_iso": "2026-12-12T06:55:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "TP4236",
+      "airline": "TAP Air Portugal",
+      "airport": "SBSG",
+      "airport_name": "Natal",
+      "scheduled": "2026-12-12T06:55:00+00:00",
+      "time_iso": "2026-12-12T06:55:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "KL9309",
+      "airline": "KLM",
+      "airport": "SBSG",
+      "airport_name": "Natal",
+      "scheduled": "2026-12-12T06:55:00+00:00",
+      "time_iso": "2026-12-12T06:55:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "H26164",
+      "airline": "SKY Airline",
+      "airport": "SBSG",
+      "airport_name": "Natal",
+      "scheduled": "2026-12-12T06:55:00+00:00",
+      "time_iso": "2026-12-12T06:55:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "CM3751",
+      "airline": "Copa Airlines",
+      "airport": "SBSG",
+      "airport_name": "Natal",
+      "scheduled": "2026-12-12T06:55:00+00:00",
+      "time_iso": "2026-12-12T06:55:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "AR7611",
+      "airline": "Aerolineas Argentinas",
+      "airport": "SBSG",
+      "airport_name": "Natal",
+      "scheduled": "2026-12-12T06:55:00+00:00",
+      "time_iso": "2026-12-12T06:55:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "G32081",
+      "airline": "GOL",
+      "airport": "SBMO",
+      "airport_name": "Maceio",
+      "scheduled": "2026-12-12T06:35:00+00:00",
+      "time_iso": "2026-12-12T06:35:00+00:00",
       "status": "programado"
     }
   ],
   "departures": [
     {
+      "callsign": "LH4658",
+      "airline": "Lufthansa",
+      "airport": "SBBR",
+      "airport_name": "Brasilia",
+      "scheduled": "2026-12-12T08:00:00+00:00",
+      "time_iso": "2026-12-12T08:00:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "TP4114",
+      "airline": "TAP Air Portugal",
+      "airport": "SBCT",
+      "airport_name": "Curitiba",
+      "scheduled": "2026-12-12T08:00:00+00:00",
+      "time_iso": "2026-12-12T08:00:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "KL9272",
+      "airline": "KLM",
+      "airport": "SBCT",
+      "airport_name": "Curitiba",
+      "scheduled": "2026-12-12T08:00:00+00:00",
+      "time_iso": "2026-12-12T08:00:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "EK3679",
+      "airline": "Emirates",
+      "airport": "SBCT",
+      "airport_name": "Curitiba",
+      "scheduled": "2026-12-12T08:00:00+00:00",
+      "time_iso": "2026-12-12T08:00:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "CM3671",
+      "airline": "Copa Airlines",
+      "airport": "SBCT",
+      "airport_name": "Curitiba",
+      "scheduled": "2026-12-12T08:00:00+00:00",
+      "time_iso": "2026-12-12T08:00:00+00:00",
+      "status": "programado"
+    },
+    {
       "callsign": "JA3813",
       "airline": "JetSMART",
       "airport": "SABE",
       "airport_name": "SABE",
-      "scheduled": "2026-12-11T08:05:00+00:00",
-      "time_iso": "2026-12-11T08:05:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "G32006",
-      "airline": "GOL",
-      "airport": "SBBE",
-      "airport_name": "Belem",
-      "scheduled": "2026-12-11T08:00:00+00:00",
-      "time_iso": "2026-12-11T08:00:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "TP5836",
-      "airline": "TAP Air Portugal",
-      "airport": "SBBE",
-      "airport_name": "Belem",
-      "scheduled": "2026-12-11T08:00:00+00:00",
-      "time_iso": "2026-12-11T08:00:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "KL9262",
-      "airline": "KLM",
-      "airport": "SBBE",
-      "airport_name": "Belem",
-      "scheduled": "2026-12-11T08:00:00+00:00",
-      "time_iso": "2026-12-11T08:00:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "AV4621",
-      "airline": "avianca",
-      "airport": "SBBE",
-      "airport_name": "Belem",
-      "scheduled": "2026-12-11T08:00:00+00:00",
-      "time_iso": "2026-12-11T08:00:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "AR7431",
-      "airline": "Aerolineas Argentinas",
-      "airport": "SBBE",
-      "airport_name": "Belem",
-      "scheduled": "2026-12-11T08:00:00+00:00",
-      "time_iso": "2026-12-11T08:00:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "AA7701",
-      "airline": "American Airlines",
-      "airport": "SBBE",
-      "airport_name": "Belem",
-      "scheduled": "2026-12-11T08:00:00+00:00",
-      "time_iso": "2026-12-11T08:00:00+00:00",
+      "scheduled": "2026-12-12T08:05:00+00:00",
+      "time_iso": "2026-12-12T08:05:00+00:00",
       "status": "programado"
     },
     {
@@ -974,17 +965,62 @@
       "airline": "LATAM Airlines",
       "airport": "SBBR",
       "airport_name": "Brasilia",
-      "scheduled": "2026-12-11T08:00:00+00:00",
-      "time_iso": "2026-12-11T08:00:00+00:00",
+      "scheduled": "2026-12-12T08:00:00+00:00",
+      "time_iso": "2026-12-12T08:00:00+00:00",
       "status": "programado"
     },
     {
-      "callsign": "LH4658",
-      "airline": "Lufthansa",
-      "airport": "SBBR",
-      "airport_name": "Brasilia",
-      "scheduled": "2026-12-11T08:00:00+00:00",
-      "time_iso": "2026-12-11T08:00:00+00:00",
+      "callsign": "G32040",
+      "airline": "GOL",
+      "airport": "SBCT",
+      "airport_name": "Curitiba",
+      "scheduled": "2026-12-12T08:00:00+00:00",
+      "time_iso": "2026-12-12T08:00:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "AV4617",
+      "airline": "avianca",
+      "airport": "SBCT",
+      "airport_name": "Curitiba",
+      "scheduled": "2026-12-12T08:00:00+00:00",
+      "time_iso": "2026-12-12T08:00:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "AA7714",
+      "airline": "American Airlines",
+      "airport": "SBCT",
+      "airport_name": "Curitiba",
+      "scheduled": "2026-12-12T08:00:00+00:00",
+      "time_iso": "2026-12-12T08:00:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "AD4028",
+      "airline": "Azul",
+      "airport": "SBKP",
+      "airport_name": "Campinas / Viracopos",
+      "scheduled": "2026-12-12T08:00:00+00:00",
+      "time_iso": "2026-12-12T08:00:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "CM7181",
+      "airline": "Copa Airlines",
+      "airport": "SBKP",
+      "airport_name": "Campinas / Viracopos",
+      "scheduled": "2026-12-12T08:00:00+00:00",
+      "time_iso": "2026-12-12T08:00:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "AV4337",
+      "airline": "avianca",
+      "airport": "SBKP",
+      "airport_name": "Campinas / Viracopos",
+      "scheduled": "2026-12-12T08:00:00+00:00",
+      "time_iso": "2026-12-12T08:00:00+00:00",
       "status": "programado"
     },
     {
@@ -992,116 +1028,71 @@
       "airline": "Azul",
       "airport": "SBCF",
       "airport_name": "Belo Horizonte / Confins",
-      "scheduled": "2026-12-11T08:00:00+00:00",
-      "time_iso": "2026-12-11T08:00:00+00:00",
+      "scheduled": "2026-12-12T08:00:00+00:00",
+      "time_iso": "2026-12-12T08:00:00+00:00",
       "status": "programado"
     },
     {
-      "callsign": "AV4376",
+      "callsign": "AV4318",
       "airline": "avianca",
       "airport": "SBCF",
       "airport_name": "Belo Horizonte / Confins",
-      "scheduled": "2026-12-11T08:00:00+00:00",
-      "time_iso": "2026-12-11T08:00:00+00:00",
+      "scheduled": "2026-12-12T08:00:00+00:00",
+      "time_iso": "2026-12-12T08:00:00+00:00",
       "status": "programado"
     },
     {
-      "callsign": "G31956",
+      "callsign": "G32052",
       "airline": "GOL",
-      "airport": "SBEG",
-      "airport_name": "Manaus",
-      "scheduled": "2026-12-11T07:55:00+00:00",
-      "time_iso": "2026-12-11T07:55:00+00:00",
+      "airport": "SBFZ",
+      "airport_name": "Fortaleza",
+      "scheduled": "2026-12-12T07:55:00+00:00",
+      "time_iso": "2026-12-12T07:55:00+00:00",
       "status": "programado"
     },
     {
-      "callsign": "TP5858",
+      "callsign": "TP4006",
       "airline": "TAP Air Portugal",
-      "airport": "SBEG",
-      "airport_name": "Manaus",
-      "scheduled": "2026-12-11T07:55:00+00:00",
-      "time_iso": "2026-12-11T07:55:00+00:00",
+      "airport": "SBFZ",
+      "airport_name": "Fortaleza",
+      "scheduled": "2026-12-12T07:55:00+00:00",
+      "time_iso": "2026-12-12T07:55:00+00:00",
       "status": "programado"
     },
     {
-      "callsign": "AV4637",
-      "airline": "avianca",
-      "airport": "SBEG",
-      "airport_name": "Manaus",
-      "scheduled": "2026-12-11T07:55:00+00:00",
-      "time_iso": "2026-12-11T07:55:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "AR7670",
-      "airline": "Aerolineas Argentinas",
-      "airport": "SBEG",
-      "airport_name": "Manaus",
-      "scheduled": "2026-12-11T07:55:00+00:00",
-      "time_iso": "2026-12-11T07:55:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "G32022",
-      "airline": "GOL",
-      "airport": "SBCF",
-      "airport_name": "Belo Horizonte / Confins",
-      "scheduled": "2026-12-11T07:55:00+00:00",
-      "time_iso": "2026-12-11T07:55:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "KL9268",
-      "airline": "KLM",
-      "airport": "SBCF",
-      "airport_name": "Belo Horizonte / Confins",
-      "scheduled": "2026-12-11T07:55:00+00:00",
-      "time_iso": "2026-12-11T07:55:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "TP4218",
-      "airline": "TAP Air Portugal",
-      "airport": "SBCF",
-      "airport_name": "Belo Horizonte / Confins",
-      "scheduled": "2026-12-11T07:55:00+00:00",
-      "time_iso": "2026-12-11T07:55:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "EK3671",
+      "callsign": "EK3683",
       "airline": "Emirates",
-      "airport": "SBCF",
-      "airport_name": "Belo Horizonte / Confins",
-      "scheduled": "2026-12-11T07:55:00+00:00",
-      "time_iso": "2026-12-11T07:55:00+00:00",
+      "airport": "SBFZ",
+      "airport_name": "Fortaleza",
+      "scheduled": "2026-12-12T07:55:00+00:00",
+      "time_iso": "2026-12-12T07:55:00+00:00",
       "status": "programado"
     },
     {
-      "callsign": "CM3608",
+      "callsign": "CM3694",
       "airline": "Copa Airlines",
-      "airport": "SBCF",
-      "airport_name": "Belo Horizonte / Confins",
-      "scheduled": "2026-12-11T07:55:00+00:00",
-      "time_iso": "2026-12-11T07:55:00+00:00",
+      "airport": "SBFZ",
+      "airport_name": "Fortaleza",
+      "scheduled": "2026-12-12T07:55:00+00:00",
+      "time_iso": "2026-12-12T07:55:00+00:00",
       "status": "programado"
     },
     {
-      "callsign": "AV4622",
+      "callsign": "AV4634",
       "airline": "avianca",
-      "airport": "SBCF",
-      "airport_name": "Belo Horizonte / Confins",
-      "scheduled": "2026-12-11T07:55:00+00:00",
-      "time_iso": "2026-12-11T07:55:00+00:00",
+      "airport": "SBFZ",
+      "airport_name": "Fortaleza",
+      "scheduled": "2026-12-12T07:55:00+00:00",
+      "time_iso": "2026-12-12T07:55:00+00:00",
       "status": "programado"
     },
     {
-      "callsign": "AR7410",
+      "callsign": "AR7447",
       "airline": "Aerolineas Argentinas",
-      "airport": "SBCF",
-      "airport_name": "Belo Horizonte / Confins",
-      "scheduled": "2026-12-11T07:55:00+00:00",
-      "time_iso": "2026-12-11T07:55:00+00:00",
+      "airport": "SBFZ",
+      "airport_name": "Fortaleza",
+      "scheduled": "2026-12-12T07:55:00+00:00",
+      "time_iso": "2026-12-12T07:55:00+00:00",
       "status": "programado"
     },
     {
@@ -1109,8 +1100,8 @@
       "airline": "GOL",
       "airport": "SBJP",
       "airport_name": "Joao Pessoa",
-      "scheduled": "2026-12-11T07:50:00+00:00",
-      "time_iso": "2026-12-11T07:50:00+00:00",
+      "scheduled": "2026-12-12T07:50:00+00:00",
+      "time_iso": "2026-12-12T07:50:00+00:00",
       "status": "programado"
     },
     {
@@ -1118,8 +1109,17 @@
       "airline": "TAP Air Portugal",
       "airport": "SBJP",
       "airport_name": "Joao Pessoa",
-      "scheduled": "2026-12-11T07:50:00+00:00",
-      "time_iso": "2026-12-11T07:50:00+00:00",
+      "scheduled": "2026-12-12T07:50:00+00:00",
+      "time_iso": "2026-12-12T07:50:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "EK3713",
+      "airline": "Emirates",
+      "airport": "SBJP",
+      "airport_name": "Joao Pessoa",
+      "scheduled": "2026-12-12T07:50:00+00:00",
+      "time_iso": "2026-12-12T07:50:00+00:00",
       "status": "programado"
     },
     {
@@ -1127,17 +1127,26 @@
       "airline": "Copa Airlines",
       "airport": "SBJP",
       "airport_name": "Joao Pessoa",
-      "scheduled": "2026-12-11T07:50:00+00:00",
-      "time_iso": "2026-12-11T07:50:00+00:00",
+      "scheduled": "2026-12-12T07:50:00+00:00",
+      "time_iso": "2026-12-12T07:50:00+00:00",
       "status": "programado"
     },
     {
-      "callsign": "AR7413",
+      "callsign": "AV4661",
+      "airline": "avianca",
+      "airport": "SBJP",
+      "airport_name": "Joao Pessoa",
+      "scheduled": "2026-12-12T07:50:00+00:00",
+      "time_iso": "2026-12-12T07:50:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "AR7416",
       "airline": "Aerolineas Argentinas",
       "airport": "SBJP",
       "airport_name": "Joao Pessoa",
-      "scheduled": "2026-12-11T07:50:00+00:00",
-      "time_iso": "2026-12-11T07:50:00+00:00",
+      "scheduled": "2026-12-12T07:50:00+00:00",
+      "time_iso": "2026-12-12T07:50:00+00:00",
       "status": "programado"
     },
     {
@@ -1145,8 +1154,8 @@
       "airline": "avianca",
       "airport": "SKBO",
       "airport_name": "SKBO",
-      "scheduled": "2026-12-11T07:45:00+00:00",
-      "time_iso": "2026-12-11T07:45:00+00:00",
+      "scheduled": "2026-12-12T07:45:00+00:00",
+      "time_iso": "2026-12-12T07:45:00+00:00",
       "status": "programado"
     },
     {
@@ -1154,8 +1163,8 @@
       "airline": "GOL",
       "airport": "SKBO",
       "airport_name": "SKBO",
-      "scheduled": "2026-12-11T07:45:00+00:00",
-      "time_iso": "2026-12-11T07:45:00+00:00",
+      "scheduled": "2026-12-12T07:45:00+00:00",
+      "time_iso": "2026-12-12T07:45:00+00:00",
       "status": "programado"
     },
     {
@@ -1163,8 +1172,8 @@
       "airline": "Azul",
       "airport": "SKBO",
       "airport_name": "SKBO",
-      "scheduled": "2026-12-11T07:45:00+00:00",
-      "time_iso": "2026-12-11T07:45:00+00:00",
+      "scheduled": "2026-12-12T07:45:00+00:00",
+      "time_iso": "2026-12-12T07:45:00+00:00",
       "status": "programado"
     },
     {
@@ -1172,53 +1181,17 @@
       "airline": "LATAM Airlines",
       "airport": "SBCT",
       "airport_name": "Curitiba",
-      "scheduled": "2026-12-11T07:40:00+00:00",
-      "time_iso": "2026-12-11T07:40:00+00:00",
+      "scheduled": "2026-12-12T07:40:00+00:00",
+      "time_iso": "2026-12-12T07:40:00+00:00",
       "status": "programado"
     },
     {
-      "callsign": "AR8334",
+      "callsign": "AR8114",
       "airline": "Aerolineas Argentinas",
       "airport": "SBCT",
       "airport_name": "Curitiba",
-      "scheduled": "2026-12-11T07:40:00+00:00",
-      "time_iso": "2026-12-11T07:40:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "G32004",
-      "airline": "GOL",
-      "airport": "SBPS",
-      "airport_name": "Porto Seguro",
-      "scheduled": "2026-12-11T07:40:00+00:00",
-      "time_iso": "2026-12-11T07:40:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "KL9366",
-      "airline": "KLM",
-      "airport": "SBPS",
-      "airport_name": "Porto Seguro",
-      "scheduled": "2026-12-11T07:40:00+00:00",
-      "time_iso": "2026-12-11T07:40:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "AV4630",
-      "airline": "avianca",
-      "airport": "SBPS",
-      "airport_name": "Porto Seguro",
-      "scheduled": "2026-12-11T07:40:00+00:00",
-      "time_iso": "2026-12-11T07:40:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "AR7688",
-      "airline": "Aerolineas Argentinas",
-      "airport": "SBPS",
-      "airport_name": "Porto Seguro",
-      "scheduled": "2026-12-11T07:40:00+00:00",
-      "time_iso": "2026-12-11T07:40:00+00:00",
+      "scheduled": "2026-12-12T07:40:00+00:00",
+      "time_iso": "2026-12-12T07:40:00+00:00",
       "status": "programado"
     },
     {
@@ -1226,8 +1199,8 @@
       "airline": "GOL",
       "airport": "SBSG",
       "airport_name": "Natal",
-      "scheduled": "2026-12-11T07:40:00+00:00",
-      "time_iso": "2026-12-11T07:40:00+00:00",
+      "scheduled": "2026-12-12T07:40:00+00:00",
+      "time_iso": "2026-12-12T07:40:00+00:00",
       "status": "programado"
     },
     {
@@ -1235,8 +1208,8 @@
       "airline": "TAP Air Portugal",
       "airport": "SBSG",
       "airport_name": "Natal",
-      "scheduled": "2026-12-11T07:40:00+00:00",
-      "time_iso": "2026-12-11T07:40:00+00:00",
+      "scheduled": "2026-12-12T07:40:00+00:00",
+      "time_iso": "2026-12-12T07:40:00+00:00",
       "status": "programado"
     },
     {
@@ -1244,8 +1217,17 @@
       "airline": "KLM",
       "airport": "SBSG",
       "airport_name": "Natal",
-      "scheduled": "2026-12-11T07:40:00+00:00",
-      "time_iso": "2026-12-11T07:40:00+00:00",
+      "scheduled": "2026-12-12T07:40:00+00:00",
+      "time_iso": "2026-12-12T07:40:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "EK3719",
+      "airline": "Emirates",
+      "airport": "SBSG",
+      "airport_name": "Natal",
+      "scheduled": "2026-12-12T07:40:00+00:00",
+      "time_iso": "2026-12-12T07:40:00+00:00",
       "status": "programado"
     },
     {
@@ -1253,8 +1235,8 @@
       "airline": "Copa Airlines",
       "airport": "SBSG",
       "airport_name": "Natal",
-      "scheduled": "2026-12-11T07:40:00+00:00",
-      "time_iso": "2026-12-11T07:40:00+00:00",
+      "scheduled": "2026-12-12T07:40:00+00:00",
+      "time_iso": "2026-12-12T07:40:00+00:00",
       "status": "programado"
     },
     {
@@ -1262,8 +1244,8 @@
       "airline": "avianca",
       "airport": "SBSG",
       "airport_name": "Natal",
-      "scheduled": "2026-12-11T07:40:00+00:00",
-      "time_iso": "2026-12-11T07:40:00+00:00",
+      "scheduled": "2026-12-12T07:40:00+00:00",
+      "time_iso": "2026-12-12T07:40:00+00:00",
       "status": "programado"
     },
     {
@@ -1271,8 +1253,35 @@
       "airline": "Aerolineas Argentinas",
       "airport": "SBSG",
       "airport_name": "Natal",
-      "scheduled": "2026-12-11T07:40:00+00:00",
-      "time_iso": "2026-12-11T07:40:00+00:00",
+      "scheduled": "2026-12-12T07:40:00+00:00",
+      "time_iso": "2026-12-12T07:40:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "G32190",
+      "airline": "GOL",
+      "airport": "SBEG",
+      "airport_name": "Manaus",
+      "scheduled": "2026-12-12T07:35:00+00:00",
+      "time_iso": "2026-12-12T07:35:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "TP5858",
+      "airline": "TAP Air Portugal",
+      "airport": "SBEG",
+      "airport_name": "Manaus",
+      "scheduled": "2026-12-12T07:35:00+00:00",
+      "time_iso": "2026-12-12T07:35:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "AV2664",
+      "airline": "avianca",
+      "airport": "SBEG",
+      "airport_name": "Manaus",
+      "scheduled": "2026-12-12T07:35:00+00:00",
+      "time_iso": "2026-12-12T07:35:00+00:00",
       "status": "programado"
     },
     {
@@ -1280,8 +1289,8 @@
       "airline": "LATAM Airlines",
       "airport": "SBGR",
       "airport_name": "Sao Paulo / Guarulhos",
-      "scheduled": "2026-12-11T07:30:00+00:00",
-      "time_iso": "2026-12-11T07:30:00+00:00",
+      "scheduled": "2026-12-12T07:30:00+00:00",
+      "time_iso": "2026-12-12T07:30:00+00:00",
       "status": "programado"
     },
     {
@@ -1289,8 +1298,8 @@
       "airline": "Qatar Airways",
       "airport": "SBGR",
       "airport_name": "Sao Paulo / Guarulhos",
-      "scheduled": "2026-12-11T07:30:00+00:00",
-      "time_iso": "2026-12-11T07:30:00+00:00",
+      "scheduled": "2026-12-12T07:30:00+00:00",
+      "time_iso": "2026-12-12T07:30:00+00:00",
       "status": "programado"
     },
     {
@@ -1298,8 +1307,8 @@
       "airline": "Delta Air Lines",
       "airport": "SBGR",
       "airport_name": "Sao Paulo / Guarulhos",
-      "scheduled": "2026-12-11T07:30:00+00:00",
-      "time_iso": "2026-12-11T07:30:00+00:00",
+      "scheduled": "2026-12-12T07:30:00+00:00",
+      "time_iso": "2026-12-12T07:30:00+00:00",
       "status": "programado"
     },
     {
@@ -1307,8 +1316,8 @@
       "airline": "Aerolineas Argentinas",
       "airport": "SBGR",
       "airport_name": "Sao Paulo / Guarulhos",
-      "scheduled": "2026-12-11T07:30:00+00:00",
-      "time_iso": "2026-12-11T07:30:00+00:00",
+      "scheduled": "2026-12-12T07:30:00+00:00",
+      "time_iso": "2026-12-12T07:30:00+00:00",
       "status": "programado"
     },
     {
@@ -1316,26 +1325,71 @@
       "airline": "Aeromexico",
       "airport": "SBGR",
       "airport_name": "Sao Paulo / Guarulhos",
-      "scheduled": "2026-12-11T07:30:00+00:00",
-      "time_iso": "2026-12-11T07:30:00+00:00",
+      "scheduled": "2026-12-12T07:30:00+00:00",
+      "time_iso": "2026-12-12T07:30:00+00:00",
       "status": "programado"
     },
     {
-      "callsign": "G32018",
+      "callsign": "G32010",
       "airline": "GOL",
-      "airport": "SBFI",
-      "airport_name": "Foz do Iguacu",
-      "scheduled": "2026-12-11T07:30:00+00:00",
-      "time_iso": "2026-12-11T07:30:00+00:00",
+      "airport": "SBBE",
+      "airport_name": "Belem",
+      "scheduled": "2026-12-12T07:30:00+00:00",
+      "time_iso": "2026-12-12T07:30:00+00:00",
       "status": "programado"
     },
     {
-      "callsign": "TP5948",
+      "callsign": "TP5836",
       "airline": "TAP Air Portugal",
-      "airport": "SBFI",
-      "airport_name": "Foz do Iguacu",
-      "scheduled": "2026-12-11T07:30:00+00:00",
-      "time_iso": "2026-12-11T07:30:00+00:00",
+      "airport": "SBBE",
+      "airport_name": "Belem",
+      "scheduled": "2026-12-12T07:30:00+00:00",
+      "time_iso": "2026-12-12T07:30:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "AR7443",
+      "airline": "Aerolineas Argentinas",
+      "airport": "SBBE",
+      "airport_name": "Belem",
+      "scheduled": "2026-12-12T07:30:00+00:00",
+      "time_iso": "2026-12-12T07:30:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "G32094",
+      "airline": "GOL",
+      "airport": "SBKP",
+      "airport_name": "Campinas / Viracopos",
+      "scheduled": "2026-12-12T07:20:00+00:00",
+      "time_iso": "2026-12-12T07:20:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "TP5751",
+      "airline": "TAP Air Portugal",
+      "airport": "SBKP",
+      "airport_name": "Campinas / Viracopos",
+      "scheduled": "2026-12-12T07:20:00+00:00",
+      "time_iso": "2026-12-12T07:20:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "KL9296",
+      "airline": "KLM",
+      "airport": "SBKP",
+      "airport_name": "Campinas / Viracopos",
+      "scheduled": "2026-12-12T07:20:00+00:00",
+      "time_iso": "2026-12-12T07:20:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "CM3570",
+      "airline": "Copa Airlines",
+      "airport": "SBKP",
+      "airport_name": "Campinas / Viracopos",
+      "scheduled": "2026-12-12T07:20:00+00:00",
+      "time_iso": "2026-12-12T07:20:00+00:00",
       "status": "programado"
     },
     {
@@ -1343,8 +1397,8 @@
       "airline": "LATAM Airlines",
       "airport": "SPJC",
       "airport_name": "SPJC",
-      "scheduled": "2026-12-11T07:10:00+00:00",
-      "time_iso": "2026-12-11T07:10:00+00:00",
+      "scheduled": "2026-12-12T07:10:00+00:00",
+      "time_iso": "2026-12-12T07:10:00+00:00",
       "status": "programado"
     },
     {
@@ -1352,26 +1406,71 @@
       "airline": "Delta Air Lines",
       "airport": "SPJC",
       "airport_name": "SPJC",
-      "scheduled": "2026-12-11T07:10:00+00:00",
-      "time_iso": "2026-12-11T07:10:00+00:00",
+      "scheduled": "2026-12-12T07:10:00+00:00",
+      "time_iso": "2026-12-12T07:10:00+00:00",
       "status": "programado"
     },
     {
-      "callsign": "JJ3082",
-      "airline": "LATAM Airlines",
-      "airport": "SBFZ",
-      "airport_name": "Fortaleza",
-      "scheduled": "2026-12-11T01:05:00+00:00",
-      "time_iso": "2026-12-11T01:11:00+00:00",
-      "status": "em voo"
+      "callsign": "G31870",
+      "airline": "GOL",
+      "airport": "SBRF",
+      "airport_name": "Recife",
+      "scheduled": "2026-12-12T07:05:00+00:00",
+      "time_iso": "2026-12-12T07:05:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "TP4163",
+      "airline": "TAP Air Portugal",
+      "airport": "SBRF",
+      "airport_name": "Recife",
+      "scheduled": "2026-12-12T07:05:00+00:00",
+      "time_iso": "2026-12-12T07:05:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "EK3697",
+      "airline": "Emirates",
+      "airport": "SBRF",
+      "airport_name": "Recife",
+      "scheduled": "2026-12-12T07:05:00+00:00",
+      "time_iso": "2026-12-12T07:05:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "CM3533",
+      "airline": "Copa Airlines",
+      "airport": "SBRF",
+      "airport_name": "Recife",
+      "scheduled": "2026-12-12T07:05:00+00:00",
+      "time_iso": "2026-12-12T07:05:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "AR7482",
+      "airline": "Aerolineas Argentinas",
+      "airport": "SBRF",
+      "airport_name": "Recife",
+      "scheduled": "2026-12-12T07:05:00+00:00",
+      "time_iso": "2026-12-12T07:05:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "AD9350",
+      "airline": "Azul",
+      "airport": "SBSP",
+      "airport_name": "Sao Paulo / Congonhas",
+      "scheduled": "2026-12-12T07:00:00+00:00",
+      "time_iso": "2026-12-12T07:00:00+00:00",
+      "status": "programado"
     },
     {
       "callsign": "LA3660",
       "airline": "LATAM Airlines",
       "airport": "SBVT",
       "airport_name": "Vitoria",
-      "scheduled": "2026-12-11T07:00:00+00:00",
-      "time_iso": "2026-12-11T07:00:00+00:00",
+      "scheduled": "2026-12-12T07:00:00+00:00",
+      "time_iso": "2026-12-12T07:00:00+00:00",
       "status": "programado"
     },
     {
@@ -1379,8 +1478,8 @@
       "airline": "Aerolineas Argentinas",
       "airport": "SBVT",
       "airport_name": "Vitoria",
-      "scheduled": "2026-12-11T07:00:00+00:00",
-      "time_iso": "2026-12-11T07:00:00+00:00",
+      "scheduled": "2026-12-12T07:00:00+00:00",
+      "time_iso": "2026-12-12T07:00:00+00:00",
       "status": "programado"
     },
     {
@@ -1388,8 +1487,8 @@
       "airline": "GOL",
       "airport": "SBGR",
       "airport_name": "Sao Paulo / Guarulhos",
-      "scheduled": "2026-12-11T06:50:00+00:00",
-      "time_iso": "2026-12-11T06:50:00+00:00",
+      "scheduled": "2026-12-12T06:55:00+00:00",
+      "time_iso": "2026-12-12T06:55:00+00:00",
       "status": "programado"
     },
     {
@@ -1397,8 +1496,8 @@
       "airline": "Air Europa",
       "airport": "SBGR",
       "airport_name": "Sao Paulo / Guarulhos",
-      "scheduled": "2026-12-11T06:50:00+00:00",
-      "time_iso": "2026-12-11T06:50:00+00:00",
+      "scheduled": "2026-12-12T06:55:00+00:00",
+      "time_iso": "2026-12-12T06:55:00+00:00",
       "status": "programado"
     },
     {
@@ -1406,8 +1505,26 @@
       "airline": "TAP Air Portugal",
       "airport": "SBGR",
       "airport_name": "Sao Paulo / Guarulhos",
-      "scheduled": "2026-12-11T06:50:00+00:00",
-      "time_iso": "2026-12-11T06:50:00+00:00",
+      "scheduled": "2026-12-12T06:55:00+00:00",
+      "time_iso": "2026-12-12T06:55:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "TK9422",
+      "airline": "Turkish Airlines",
+      "airport": "SBGR",
+      "airport_name": "Sao Paulo / Guarulhos",
+      "scheduled": "2026-12-12T06:55:00+00:00",
+      "time_iso": "2026-12-12T06:55:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "SA2327",
+      "airline": "South African Airways",
+      "airport": "SBGR",
+      "airport_name": "Sao Paulo / Guarulhos",
+      "scheduled": "2026-12-12T06:55:00+00:00",
+      "time_iso": "2026-12-12T06:55:00+00:00",
       "status": "programado"
     },
     {
@@ -1415,17 +1532,8 @@
       "airline": "KLM",
       "airport": "SBGR",
       "airport_name": "Sao Paulo / Guarulhos",
-      "scheduled": "2026-12-11T06:50:00+00:00",
-      "time_iso": "2026-12-11T06:50:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "DT6099",
-      "airline": "TAAG Angola Airlines",
-      "airport": "SBGR",
-      "airport_name": "Sao Paulo / Guarulhos",
-      "scheduled": "2026-12-11T06:50:00+00:00",
-      "time_iso": "2026-12-11T06:50:00+00:00",
+      "scheduled": "2026-12-12T06:55:00+00:00",
+      "time_iso": "2026-12-12T06:55:00+00:00",
       "status": "programado"
     },
     {
@@ -1433,8 +1541,8 @@
       "airline": "avianca",
       "airport": "SBGR",
       "airport_name": "Sao Paulo / Guarulhos",
-      "scheduled": "2026-12-11T06:50:00+00:00",
-      "time_iso": "2026-12-11T06:50:00+00:00",
+      "scheduled": "2026-12-12T06:55:00+00:00",
+      "time_iso": "2026-12-12T06:55:00+00:00",
       "status": "programado"
     },
     {
@@ -1442,8 +1550,8 @@
       "airline": "Aerolineas Argentinas",
       "airport": "SBGR",
       "airport_name": "Sao Paulo / Guarulhos",
-      "scheduled": "2026-12-11T06:50:00+00:00",
-      "time_iso": "2026-12-11T06:50:00+00:00",
+      "scheduled": "2026-12-12T06:55:00+00:00",
+      "time_iso": "2026-12-12T06:55:00+00:00",
       "status": "programado"
     },
     {
@@ -1451,8 +1559,8 @@
       "airline": "Aeromexico",
       "airport": "SBGR",
       "airport_name": "Sao Paulo / Guarulhos",
-      "scheduled": "2026-12-11T06:50:00+00:00",
-      "time_iso": "2026-12-11T06:50:00+00:00",
+      "scheduled": "2026-12-12T06:55:00+00:00",
+      "time_iso": "2026-12-12T06:55:00+00:00",
       "status": "programado"
     },
     {
@@ -1460,8 +1568,8 @@
       "airline": "LATAM Airlines",
       "airport": "SBSV",
       "airport_name": "Salvador",
-      "scheduled": "2026-12-11T06:40:00+00:00",
-      "time_iso": "2026-12-11T06:40:00+00:00",
+      "scheduled": "2026-12-12T06:40:00+00:00",
+      "time_iso": "2026-12-12T06:40:00+00:00",
       "status": "programado"
     },
     {
@@ -1469,62 +1577,8 @@
       "airline": "Aerolineas Argentinas",
       "airport": "SBSV",
       "airport_name": "Salvador",
-      "scheduled": "2026-12-11T06:40:00+00:00",
-      "time_iso": "2026-12-11T06:40:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "G31840",
-      "airline": "GOL",
-      "airport": "SBVT",
-      "airport_name": "Vitoria",
-      "scheduled": "2026-12-11T06:30:00+00:00",
-      "time_iso": "2026-12-11T06:30:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "TP4015",
-      "airline": "TAP Air Portugal",
-      "airport": "SBVT",
-      "airport_name": "Vitoria",
-      "scheduled": "2026-12-11T06:30:00+00:00",
-      "time_iso": "2026-12-11T06:30:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "KL9300",
-      "airline": "KLM",
-      "airport": "SBVT",
-      "airport_name": "Vitoria",
-      "scheduled": "2026-12-11T06:30:00+00:00",
-      "time_iso": "2026-12-11T06:30:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "EK3703",
-      "airline": "Emirates",
-      "airport": "SBVT",
-      "airport_name": "Vitoria",
-      "scheduled": "2026-12-11T06:30:00+00:00",
-      "time_iso": "2026-12-11T06:30:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "AV4649",
-      "airline": "avianca",
-      "airport": "SBVT",
-      "airport_name": "Vitoria",
-      "scheduled": "2026-12-11T06:30:00+00:00",
-      "time_iso": "2026-12-11T06:30:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "AR7552",
-      "airline": "Aerolineas Argentinas",
-      "airport": "SBVT",
-      "airport_name": "Vitoria",
-      "scheduled": "2026-12-11T06:30:00+00:00",
-      "time_iso": "2026-12-11T06:30:00+00:00",
+      "scheduled": "2026-12-12T06:40:00+00:00",
+      "time_iso": "2026-12-12T06:40:00+00:00",
       "status": "programado"
     },
     {
@@ -1532,8 +1586,8 @@
       "airline": "GOL",
       "airport": "SABE",
       "airport_name": "SABE",
-      "scheduled": "2026-12-11T06:00:00+00:00",
-      "time_iso": "2026-12-11T06:00:00+00:00",
+      "scheduled": "2026-12-12T06:00:00+00:00",
+      "time_iso": "2026-12-12T06:00:00+00:00",
       "status": "programado"
     },
     {
@@ -1541,8 +1595,8 @@
       "airline": "TAP Air Portugal",
       "airport": "SABE",
       "airport_name": "SABE",
-      "scheduled": "2026-12-11T06:00:00+00:00",
-      "time_iso": "2026-12-11T06:00:00+00:00",
+      "scheduled": "2026-12-12T06:00:00+00:00",
+      "time_iso": "2026-12-12T06:00:00+00:00",
       "status": "programado"
     },
     {
@@ -1550,8 +1604,8 @@
       "airline": "KLM",
       "airport": "SABE",
       "airport_name": "SABE",
-      "scheduled": "2026-12-11T06:00:00+00:00",
-      "time_iso": "2026-12-11T06:00:00+00:00",
+      "scheduled": "2026-12-12T06:00:00+00:00",
+      "time_iso": "2026-12-12T06:00:00+00:00",
       "status": "programado"
     },
     {
@@ -1559,8 +1613,8 @@
       "airline": "avianca",
       "airport": "SABE",
       "airport_name": "SABE",
-      "scheduled": "2026-12-11T06:00:00+00:00",
-      "time_iso": "2026-12-11T06:00:00+00:00",
+      "scheduled": "2026-12-12T06:00:00+00:00",
+      "time_iso": "2026-12-12T06:00:00+00:00",
       "status": "programado"
     },
     {
@@ -1568,53 +1622,17 @@
       "airline": "Aerolineas Argentinas",
       "airport": "SABE",
       "airport_name": "SABE",
-      "scheduled": "2026-12-11T06:00:00+00:00",
-      "time_iso": "2026-12-11T06:00:00+00:00",
+      "scheduled": "2026-12-12T06:00:00+00:00",
+      "time_iso": "2026-12-12T06:00:00+00:00",
       "status": "programado"
     },
     {
-      "callsign": "G31852",
-      "airline": "GOL",
-      "airport": "SBPA",
-      "airport_name": "Porto Alegre",
-      "scheduled": "2026-12-11T06:00:00+00:00",
-      "time_iso": "2026-12-11T06:00:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "TP5880",
-      "airline": "TAP Air Portugal",
-      "airport": "SBPA",
-      "airport_name": "Porto Alegre",
-      "scheduled": "2026-12-11T06:00:00+00:00",
-      "time_iso": "2026-12-11T06:00:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "KL9292",
-      "airline": "KLM",
-      "airport": "SBPA",
-      "airport_name": "Porto Alegre",
-      "scheduled": "2026-12-11T06:00:00+00:00",
-      "time_iso": "2026-12-11T06:00:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "CM3586",
-      "airline": "Copa Airlines",
-      "airport": "SBPA",
-      "airport_name": "Porto Alegre",
-      "scheduled": "2026-12-11T06:00:00+00:00",
-      "time_iso": "2026-12-11T06:00:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "AV2620",
-      "airline": "avianca",
-      "airport": "SBPA",
-      "airport_name": "Porto Alegre",
-      "scheduled": "2026-12-11T06:00:00+00:00",
-      "time_iso": "2026-12-11T06:00:00+00:00",
+      "callsign": "AF2019",
+      "airline": "Air France",
+      "airport": "SABE",
+      "airport_name": "SABE",
+      "scheduled": "2026-12-12T06:00:00+00:00",
+      "time_iso": "2026-12-12T06:00:00+00:00",
       "status": "programado"
     },
     {
@@ -1622,8 +1640,17 @@
       "airline": "Azul",
       "airport": "SBCF",
       "airport_name": "Belo Horizonte / Confins",
-      "scheduled": "2026-12-11T06:00:00+00:00",
-      "time_iso": "2026-12-11T06:00:00+00:00",
+      "scheduled": "2026-12-12T06:00:00+00:00",
+      "time_iso": "2026-12-12T06:00:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "TP5214",
+      "airline": "TAP Air Portugal",
+      "airport": "SBCF",
+      "airport_name": "Belo Horizonte / Confins",
+      "scheduled": "2026-12-12T06:00:00+00:00",
+      "time_iso": "2026-12-12T06:00:00+00:00",
       "status": "programado"
     },
     {
@@ -1631,8 +1658,8 @@
       "airline": "Copa Airlines",
       "airport": "SBCF",
       "airport_name": "Belo Horizonte / Confins",
-      "scheduled": "2026-12-11T06:00:00+00:00",
-      "time_iso": "2026-12-11T06:00:00+00:00",
+      "scheduled": "2026-12-12T06:00:00+00:00",
+      "time_iso": "2026-12-12T06:00:00+00:00",
       "status": "programado"
     },
     {
@@ -1640,8 +1667,8 @@
       "airline": "avianca",
       "airport": "SBCF",
       "airport_name": "Belo Horizonte / Confins",
-      "scheduled": "2026-12-11T06:00:00+00:00",
-      "time_iso": "2026-12-11T06:00:00+00:00",
+      "scheduled": "2026-12-12T06:00:00+00:00",
+      "time_iso": "2026-12-12T06:00:00+00:00",
       "status": "programado"
     },
     {
@@ -1649,8 +1676,8 @@
       "airline": "LATAM Airlines",
       "airport": "SBGR",
       "airport_name": "Sao Paulo / Guarulhos",
-      "scheduled": "2026-12-11T05:55:00+00:00",
-      "time_iso": "2026-12-11T05:55:00+00:00",
+      "scheduled": "2026-12-12T05:55:00+00:00",
+      "time_iso": "2026-12-12T05:55:00+00:00",
       "status": "programado"
     },
     {
@@ -1658,8 +1685,8 @@
       "airline": "Qatar Airways",
       "airport": "SBGR",
       "airport_name": "Sao Paulo / Guarulhos",
-      "scheduled": "2026-12-11T05:55:00+00:00",
-      "time_iso": "2026-12-11T05:55:00+00:00",
+      "scheduled": "2026-12-12T05:55:00+00:00",
+      "time_iso": "2026-12-12T05:55:00+00:00",
       "status": "programado"
     },
     {
@@ -1667,8 +1694,8 @@
       "airline": "Qantas",
       "airport": "SBGR",
       "airport_name": "Sao Paulo / Guarulhos",
-      "scheduled": "2026-12-11T05:55:00+00:00",
-      "time_iso": "2026-12-11T05:55:00+00:00",
+      "scheduled": "2026-12-12T05:55:00+00:00",
+      "time_iso": "2026-12-12T05:55:00+00:00",
       "status": "programado"
     },
     {
@@ -1676,8 +1703,8 @@
       "airline": "Iberia",
       "airport": "SBGR",
       "airport_name": "Sao Paulo / Guarulhos",
-      "scheduled": "2026-12-11T05:55:00+00:00",
-      "time_iso": "2026-12-11T05:55:00+00:00",
+      "scheduled": "2026-12-12T05:55:00+00:00",
+      "time_iso": "2026-12-12T05:55:00+00:00",
       "status": "programado"
     },
     {
@@ -1685,17 +1712,8 @@
       "airline": "Delta Air Lines",
       "airport": "SBGR",
       "airport_name": "Sao Paulo / Guarulhos",
-      "scheduled": "2026-12-11T05:55:00+00:00",
-      "time_iso": "2026-12-11T05:55:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "CA7115",
-      "airline": "Air China",
-      "airport": "SBGR",
-      "airport_name": "Sao Paulo / Guarulhos",
-      "scheduled": "2026-12-11T05:55:00+00:00",
-      "time_iso": "2026-12-11T05:55:00+00:00",
+      "scheduled": "2026-12-12T05:55:00+00:00",
+      "time_iso": "2026-12-12T05:55:00+00:00",
       "status": "programado"
     },
     {
@@ -1703,8 +1721,8 @@
       "airline": "Aeromexico",
       "airport": "SBGR",
       "airport_name": "Sao Paulo / Guarulhos",
-      "scheduled": "2026-12-11T05:55:00+00:00",
-      "time_iso": "2026-12-11T05:55:00+00:00",
+      "scheduled": "2026-12-12T05:55:00+00:00",
+      "time_iso": "2026-12-12T05:55:00+00:00",
       "status": "programado"
     },
     {
@@ -1712,8 +1730,8 @@
       "airline": "Azul",
       "airport": "SBKP",
       "airport_name": "Campinas / Viracopos",
-      "scheduled": "2026-12-11T05:45:00+00:00",
-      "time_iso": "2026-12-11T05:45:00+00:00",
+      "scheduled": "2026-12-12T05:45:00+00:00",
+      "time_iso": "2026-12-12T05:45:00+00:00",
       "status": "programado"
     },
     {
@@ -1721,8 +1739,8 @@
       "airline": "Copa Airlines",
       "airport": "SBKP",
       "airport_name": "Campinas / Viracopos",
-      "scheduled": "2026-12-11T05:45:00+00:00",
-      "time_iso": "2026-12-11T05:45:00+00:00",
+      "scheduled": "2026-12-12T05:45:00+00:00",
+      "time_iso": "2026-12-12T05:45:00+00:00",
       "status": "programado"
     },
     {
@@ -1730,80 +1748,62 @@
       "airline": "avianca",
       "airport": "SBKP",
       "airport_name": "Campinas / Viracopos",
-      "scheduled": "2026-12-11T05:45:00+00:00",
-      "time_iso": "2026-12-11T05:45:00+00:00",
+      "scheduled": "2026-12-12T05:45:00+00:00",
+      "time_iso": "2026-12-12T05:45:00+00:00",
       "status": "programado"
     },
     {
-      "callsign": "AD2901",
-      "airline": "Azul",
-      "airport": "SBPA",
-      "airport_name": "Porto Alegre",
-      "scheduled": "2026-12-11T05:30:00+00:00",
-      "time_iso": "2026-12-11T05:30:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "LA3791",
-      "airline": "LATAM Airlines",
+      "callsign": "G31837",
+      "airline": "GOL",
       "airport": "SBBR",
       "airport_name": "Brasilia",
-      "scheduled": "2026-12-11T05:25:00+00:00",
-      "time_iso": "2026-12-11T05:25:00+00:00",
+      "scheduled": "2026-12-12T05:35:00+00:00",
+      "time_iso": "2026-12-12T05:35:00+00:00",
       "status": "programado"
     },
     {
-      "callsign": "IB6490",
-      "airline": "Iberia",
-      "airport": "SBBR",
-      "airport_name": "Brasilia",
-      "scheduled": "2026-12-11T05:25:00+00:00",
-      "time_iso": "2026-12-11T05:25:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "AR8237",
-      "airline": "Aerolineas Argentinas",
-      "airport": "SBBR",
-      "airport_name": "Brasilia",
-      "scheduled": "2026-12-11T05:25:00+00:00",
-      "time_iso": "2026-12-11T05:25:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "AD4208",
-      "airline": "Azul",
-      "airport": "SBCT",
-      "airport_name": "Curitiba",
-      "scheduled": "2026-12-11T05:20:00+00:00",
-      "time_iso": "2026-12-11T05:20:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "TP5320",
+      "callsign": "TP4029",
       "airline": "TAP Air Portugal",
-      "airport": "SBRF",
-      "airport_name": "Recife",
-      "scheduled": "2026-12-11T05:00:00+00:00",
-      "time_iso": "2026-12-11T05:00:00+00:00",
+      "airport": "SBBR",
+      "airport_name": "Brasilia",
+      "scheduled": "2026-12-12T05:35:00+00:00",
+      "time_iso": "2026-12-12T05:35:00+00:00",
       "status": "programado"
     },
     {
-      "callsign": "CM7078",
+      "callsign": "KL9264",
+      "airline": "KLM",
+      "airport": "SBBR",
+      "airport_name": "Brasilia",
+      "scheduled": "2026-12-12T05:35:00+00:00",
+      "time_iso": "2026-12-12T05:35:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "EK3677",
+      "airline": "Emirates",
+      "airport": "SBBR",
+      "airport_name": "Brasilia",
+      "scheduled": "2026-12-12T05:35:00+00:00",
+      "time_iso": "2026-12-12T05:35:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "CM3562",
       "airline": "Copa Airlines",
-      "airport": "SBRF",
-      "airport_name": "Recife",
-      "scheduled": "2026-12-11T05:00:00+00:00",
-      "time_iso": "2026-12-11T05:00:00+00:00",
+      "airport": "SBBR",
+      "airport_name": "Brasilia",
+      "scheduled": "2026-12-12T05:35:00+00:00",
+      "time_iso": "2026-12-12T05:35:00+00:00",
       "status": "programado"
     },
     {
-      "callsign": "AV4326",
+      "callsign": "AV4643",
       "airline": "avianca",
-      "airport": "SBRF",
-      "airport_name": "Recife",
-      "scheduled": "2026-12-11T05:00:00+00:00",
-      "time_iso": "2026-12-11T05:00:00+00:00",
+      "airport": "SBBR",
+      "airport_name": "Brasilia",
+      "scheduled": "2026-12-12T05:35:00+00:00",
+      "time_iso": "2026-12-12T05:35:00+00:00",
       "status": "programado"
     }
   ]
